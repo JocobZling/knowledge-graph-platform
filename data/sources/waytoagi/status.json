@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "fetched_at": "2026-12-18T13:14:42+08:00",
+  "fetched_at": "2026-12-18T13:26:27+08:00",
   "source_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
   "final_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
-  "method": "playwright",
+  "method": "playwright-virtualized-scroll",
   "response_status": 200,
-  "content_chars": 1227,
-  "content_sha256": "7b357d68b45caf21785757af52e7a491458456967692de55ba5fd7162076a032"
+  "content_chars": 12568,
+  "content_sha256": "b09614f96db7538a98adb10e41d864f400f9e40930290218088d507717f224df"
 }
