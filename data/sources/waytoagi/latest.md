@@ -1,10 +1,10 @@
 ---
 title: "WayToAGI Source Cache"
-fetched_at: "2026-12-24T14:09:03+08:00"
+fetched_at: "2026-12-25T13:54:24+08:00"
 source_url: "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e"
 final_url: "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e"
-retrieval_method: "playwright-virtualized-scroll"
-content_sha256: "b9ba69802d29942e2af90990de878a42a61b8eef33b9f2708953700eb0d0f3a4"
+retrieval_method: "playwright"
+content_sha256: "32fb4edf67e46f374de167dc72256a1a10c180e53403c0a1d98bdce0005b6bde"
 page_title: "通往AGI之路 - 飞书云文档"
 status: "success"
 ---
@@ -12,10 +12,15 @@ status: "success"
 # 通往AGI之路 - 飞书云文档
 
 WaytoAGI
+
 🌈
 通往AGI之路
-最新修改时间为12月23日
+
+最新修改时间为12月25日
+
 登录/注册
+🌈
+通往AGI之路
 🎯 愿景和目标
 🔖 简介 | WaytoAGI.com
 🚗加入社区三部曲
@@ -25,6 +30,7 @@ WaytoAGI
 📺直播共学
 🎡近期活动
 🎏 近 7 日更新日志
+12 月 24 日
 12 月 23 日
 12 月 22 日
 12 月 21 日
@@ -32,7 +38,6 @@ WaytoAGI
 12 月 19 日
 12 月 18 日
 12 月 17 日
-12 月 16 日
 💬 飞书 & 微信交流群
 🏠加入WaytoAGI-填写后加入飞书/微信群
 🙏 友情推荐
@@ -49,305 +54,75 @@ WaytoAGI
 📣 查看公众号
 💬 加入群聊
 🧭 快速入口
+🎯 愿景和目标
 🌈 访问官网
 📖 知识库首页
+🌈
+通往AGI之路
 2023年4月26日创建
-4094952
-8237610
+4098713
+8243973
 3316
 788
 🎯  愿景和目标
+
 💡
 要实现通用人工智能（AGI）也许有很长的路要走，
 我们的目标是让每个人的学习过程少走弯路，让更多的人因 AI 而强大。
+
 🔖  简介  |  WaytoAGI.com
+
 欢迎来到通往 AGI 之路 / WaytoAGI社区是致力于人工智能学习的知识库与社区平台，提供系统全面的 AI 学习路径，整合资源、组织实践活动。覆盖1000万+学习者，知识库访问量超亿次，联动 180 所高校及 100 + 企业，举办 600 + 场活动。
+
 🏡
 通往 AGI 之路｜知识库与社区介绍｜
 👋
 通往AGI之路社区 业务说明｜
 WaytoAGI 品牌 VI
+
 公众号：通往 AGI 之路
-Bilibili｜小红书｜Twitter
+  Bilibili｜小红书｜Twitter
+
+🚗加入社区三部曲
+
 » 1️⃣ 开源免费知识库，包含所有资料，最新动态和日常活动
 解锁每月线下 AI 切磋大会、各类 AIGC 赛事...
 资料地址（首页每日资讯+左上角目录可展开）
 »
+🌈
+通往AGI之路
+
 » 2️⃣ 日常共学：每天晚 8 点共学直播（必订！）：
 一键订阅直播日历，每天上新知识不漏看！
 或关注 #通往AGI之路视频号
 »  订阅日程
+
 » 3️⃣ 加入群聊：获取最新动态，参与交流共建
+
 » 立即加入
+
+📝 欢迎投稿
+
 不错的教程见解等欢迎投稿：
 🔬 AI技术探讨与分析
 💡 实践经验与案例分享
 🚀 行业动态与趋势观察
 💻 开发心得与技术教程
+
 投稿要求：                                              ✅ 原创、严谨、有深度
 📊 配图说明更佳
 🎯 观点明确，结构清晰
 📏 建议字数1500-5000字
+
 审核流程：
 📬 提交后2-3工作日反馈
 ✍ 必要时沟通修改建议
 »»»立即投稿
+
 评论（1）
 跳转至首条评论
 帮助中心
 快捷键
-🏄‍♀️
-AI 硬件的世界很大——从小巧的桌面智能设备，到科幻级的具身机器人。这一期，我们从最扎实的起点出发，让你真正入门，不走马观花。后面还有更刺激的，先打好地基。
-立即报名
-所有历史直播回放看这里👇👇👇
-晚8点共学
-🔥 最新与往期场次 · 🗂️ 按系列看
-🥇
-WaytoAGI近期活动备份鼓励大家以赛代练，多参加活动，和社区小伙伴一起动手实操
-近期活动
-画册
-查看所有更新日志：
-📦 往期回看
-◦
-《
-实测Claude Opus 5.6和Sonnet 5.6，无法复刻的GPT-6.3 Astra奇迹。》编程跑分超过了 GPT-6.3 Astra 的 Claude 5.6，能复刻此前那些刷屏的神级玩法吗？卡尔实测了 15 个案例，其中 6 个与 Astra 正面对比，结果却和跑分榜上的表现有些出入。最让人惊喜的是，免费版 Sonnet 5.6 仅用 22 分钟就做出了一款颇有《跑跑卡丁车》味道的网页游戏。文中附有完整提示词和成品演示，一起来看看！
-分享最近很火的 8 个 AI 视频玩法，附完整提示词》最近在海外刷屏的弧线转场短片，甚至连 Claude 新模型的发布视频都用上了这种构图。只要让不同画面的主体轮廓沿着同一条圆弧排列，就能实现丝滑转场。冷逸用 TapNow 实测了 8 种热门 AI 视频玩法，从城市宣传片到格斗场面、30 秒一镜到底的雪崩大片，完整展示了如何让多个 AI 分工完成分镜设计、素材生成、配乐和剪辑。每个案例都附有成片、制作过程和完整提示词，想找视频创作灵感的朋友可以直接拿去试试！
-如何像顶尖 0.01% 的人那样清晰表达你的想法》明明脑子里想得很清楚，一开口却越说越乱，讲了半天，对方还是没抓住重点。到底怎样才能把复杂的想法讲得既简洁又有说服力？曾为多位 CEO、创业者和投资人提供表达辅导的 Michael Hewitt，分享了一套五步表达法。无论是日常汇报、产品介绍还是公开演讲，都可以跟着文中的练习，试着把自己最想表达的观点浓缩成一句话。
-Google DeepMind 加速复盘：从 28 天连发两代前沿模型，到个人智能体与多智能体集群》过去，Google DeepMind发布两代前沿模型要间隔 200 多天，如今却在 28 天内接连发布两款。谷歌的 AI 研发速度为什么突然变得这么快？宝玉整理了 Gemini 两位核心负责人在 a16z 播客中的深度访谈，揭秘谷歌如何通过研发团队协同、10 万名工程师及各岗位员工参与内测，将反馈周期从几个月缩短至一周。
-如何利用 AI，快速进入一个完全陌生的领域？》有没有发现，用 AI 查资料、解决问题的速度越来越快，但离开 AI，自己好像还是什么都不会？获取知识和真正掌握知识之间，还有很长一段距离。作者分享了一套利用 AI 快速进入陌生领域的六阶段学习法。从搭建知识地图、筛选最值得学习的 20% 核心知识，到通过真实项目练习、查漏补缺，逐步培养独立解决问题的能力。
-DeepSeek 推理框架第一步：从提示词到引擎入口》DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。
-初中生要上台讲将军饮马，我把他自己写的网页丢给 AI，换回一整套课件》作者把自己儿子暑假做的交互网页交给AI，做出了一套包含66秒 3D 讲题微课、海报和PPT的完整课件。通过代码生成动画，让抽象的几何推导过程直观呈现，发现错误还能局部修改，无需重新生成。文中附有完整提示词、成品展示和踩坑记录，除了老师和家长，经常做工作汇报、产品演示的朋友也能从中找到灵感。
-FDE（Forward Deployed Engineer）路线图与资源》AI 产品演示时效果惊艳，一接入企业真实的业务系统却处处碰壁。为了解决这个问题，越来越多人开始关注 FDE（前置部署工程师）这一岗位。他们既要懂技术，也要深入客户业务，推动 AI 产品真正落地。作者整理了一份包含 15 个学习阶段的 FDE 成长路线图，每个主题都配有免费学习资料。想转型 AI 应用开发的朋友，可以对照这份清单查漏补缺。
-8237611
-在即梦实测 Seedance 2.6、可灵 4.5、PixVerse V7、HappyWan，谁才是真神？》只给一个字，让 AI 自己构思剧情、设计镜头，拍出一段 15 秒的真人电影短片，谁的演技最自然？冷逸在即梦里测评了 Seedance 2.6、可灵 4.5、PixVerse V7 和 HappyWan 四款视频模型。实测下来，Seedance 2.6 在叙事和人物表演上更胜一筹，HappyWan 则在电商广告中表现突出。文中附有完整提示词和成片对比，做 AI 视频的朋友可以直观看看，哪款模型更适合自己的创作需求。
-Sip：一款 AI 阅读黑科技产品》公众号文章收藏了一堆，播客订阅了不少，电子书也囤了好几本，真正看完的却没几个。为了解决信息太多、根本看不过来的问题，向阳乔木做了一款免费开源的 AI 阅读工具 Sip。它能把散落在各个平台的内容汇总成每日早报，将长文转成知识卡片和讲解视频，给两小时的英文播客生成双语字幕，甚至还能自动关联你过去读过的内容。经常陷入信息过载的朋友，可以看看这段 10 分钟的上手演示。
-如何用第一性原理思维解决任何问题（扩展版）》很多时候，我们放弃一个目标，是因为觉得成本太高、耗时太长，或者自己不具备某些条件。但有没有想过，这些限制可能只是某种解决方案的门槛，换条路就能绕过去？这篇文章用 9 个核心理念讲透「第一性原理」，并设计了一套 90 分钟的实操练习，带你区分客观事实和惯性认知，重新拆解目标、寻找替代方案。文末附有完整案例和空白模板，不妨拿一个曾经让你望而却步的目标，重新推演一遍。
-Claude 5.6 模型的灰度实验过程》Claude Opus 5.6 正式发布前 19 天，部分用户可能就已经用上了，甚至有人在使用 Fable 5.2 时，背后实际运行的却是 Opus 5.6。作者通过近一个月的模型指纹监测，结合回答内容、生成速度和多组题库盲测，还原了 Claude 5.6 从小范围测试、多版本竞争到正式发布的全过程。平时觉得同一个模型突然变聪明、变笨，或者回答风格变了，或许并非错觉。来看看大模型厂商是如何悄悄测试新版本的。
-如何充分利用 Opus 5.6》同样是操作鼠标完成一幅 144 块的拼图，Claude Opus 5.5一次都没成功，Opus 5.6却5次全部完成。除了视觉理解和电脑操作能力，新模型在解决复杂问题上还有哪些提升？一起来看看
-如何稳定做出高质量 AI 短片？拆解我的 Orca 视频工作流》做 AI 短片最怕的就是，花了大量积分生成视频，才发现画风不统一、镜头穿帮、配乐节奏对不上。等到下一次创作，又得从头摸索。作者用Orca搭建了一套视频创作工作流，陆续完成了《杭州》《节气》《山海经·异兽特展》等6 部国风短片。从多个 AI 分工协作、独立审查分镜，到先定配乐再做画面，每个环节都设置了质量检查，还能复用以往的素材和创作经验。来上手试试！
-SEO 排名掉了就 AI 改？你可能连问题都找错了》网站搜索排名下跌，第一反应就是让 AI 改页面、优化关键词？先别急，可能连问题都找错了。即使网站流量翻了一倍，真正使用工具并成功导出的用户却可能更少了。子木分享了一套 SEO 排查思路，从分析哪些关键词丢失了流量、哪些竞品抢走了排名，到追踪用户在哪一步放弃操作。做独立站和出海产品的朋友值得看看，除了关注流量涨跌，更要关注用户进来后，有没有真正解决问题。
-Super Input：下一代 AI 超级应用的机会》AI 每天帮你筛选出10封重要邮件，但因为担心它遗漏关键信息，你还是忍不住自己反复检查邮箱。这样的AI，到底是在帮你省心，还是给你增加了管理负担？真格基金戴雨森提出，下一代AI超级应用的机会可能藏在「超级输入」里。随着模型的生成能力逐渐趋同，谁能持续关注用户所处的环境，真正理解用户的需求和顾虑，谁就更有竞争力。
-完整解读斯坦福和Anthropic同天发的两份报告，AI进入大算账时代。》每次新模型发布，大家都在关注谁的跑分更高、哪家的会员更值得买。但斯坦福的一项调查发现，用户从 AI 中获得的实际收益差异，能由模型选择解释的还不到 1%。卡尔结合斯坦福和 Anthropic 同日发布的两份报告，拆解了普通人如何用 AI 省时省钱，以及企业团队如何评估新模型、降低使用成本。
-GSC 上万个 404 错误页面怎么查？》网站改版后，突然冒出上万个 404 错误页面，连 AI 都没能找出真正的原因。子木换了个思路：这些网址本来就不存在，Google 又是从哪里发现它们的？顺着链接来源往回查，他发现 80% 的错误网址都指向了几类多语言列表页，最终定位到隐藏的技术问题。做独立站、出海业务和SEO的朋友可以收藏看看。
-Suno v6.1 这次更新了什么、怎么用》用 Suno 做音乐，声音发闷、唱到后半段音质下降、男女对唱分不清谁该唱哪句……这次 Suno v6.1 的更新，重点改善了这些让创作者头疼的问题。
-AI音乐周刊 W.A 059》Suno 本周除了更新 v6.1，还推出了全新的手机端音乐创作玩法 Spin。与此同时，谷歌发布 Lyria 4，让 AI 学会先规划歌曲结构，再生成整首音乐。本期《AI 音乐周刊》还整理了 Spotify 拟推出的 AI 混音分成机制、多起版权争议及 10 篇精选论文。
-从 CLI 回到 MCP：今天我们该如何为 Agent 设计工具》年初，OpenClaw创始人和Karpathy都在力推CLI，一度引发了「MCP 已死」的讨论。到了年底，谷歌、Salesforce等大厂却仍在持续加码MCP。风向为什么又变了？曾写出爆款文章《CLI is All Agents Need》的作者，重新审视了自己的判断。从两种工具调用方式的优劣，到如何减少 AI 的记忆负担、让它更准确地找到并使用工具，给正在搭建智能体的开发者提供了五条实用的设计原则。
-Claude Code 与平台负责人深度访谈：当 AI 写完 100% 代码之后》当Claude Code的代码已经 100% 由 AI 编写，Anthropic 甚至取消了传统的编程面试，转而考察候选人能否借助 AI 解决真实问题。那未来，什么样的工程师更有竞争力？
-测了上亿条视频，B 站把选模型整明白了》今年已经发布了 35 款 AI 视频模型，做短剧、拍广告、做动画，到底该选哪一个？B 站的 updream 团队跑了上亿条视频，将创作需求拆成数千个具体场景，推出了能根据需求自动匹配模型的 Auto 模式。冷逸拿 5 个不同场景进行了实测，还整理了 30 款主流视频模型的参数、价格和适用场景，或许可以帮你少走弯路，少花冤枉钱。
-7x24h的Agent开发团队实践》让多个 AI 智能体组成一支 7×24 小时运转的研发团队，到底该怎么分工？孔某人在几十万行代码的项目中发现，即便把 AI 的上下文扩展到 80 万，面对多条开发任务时，依然会顾此失彼。为此，他逐步搭建了一套从总控、分方向管理到具体执行的协作架构。更有意思的是，AI 团队和人类团队的管理逻辑并不完全相同。什么时候该增加新角色？哪些职责值得独立出来？这份实战复盘提供了不少值得借鉴的思路。
-12.14-12.20｜本周顶级 AI 论文》让更多 AI 一起讨论，答案就会更准确吗？一项研究发现，当 17 个 AI 反复传递相同的误导信息时，准确率竟跌至 10.2%。即便有 AI 掌握正确线索，也容易被多数意见淹没。本周精选的 10 篇论文中，还有谷歌如何让 AI 自动优化提示词、微软如何让模型在有限预算下解决更多难题等研究。正在搭建智能体的朋友，可以重点看看这些实验，哪些设计真正提升了效果，哪些只是在增加成本。
-Lex Fridman 对谈 Boris 与 Katelyn：Claude Code、AI Agent 与 Coding 的未来，产出已达 10–100 倍》Claude Code 的代码已经 100% 由 Claude 自己编写，甚至连负责人 Boris 都有半年没读过代码了。那 Anthropic 的工程师们，每天到底在忙些什么？在 Lex Fridman 最新一期播客中，Boris 和 Katelyn 分享了团队内部真实的研发方式：如何让成百上千个 AI 自主分工，完成从功能开发、代码审查到安全检查的全过程。当写代码逐渐交给 AI，工程师的核心竞争力又将转向哪里？
-4094953
-8237614
-工具搜索模式详解》给 AI 智能体接入的工具越来越多，为什么反而更容易选错工具、消耗更多额度？原因之一是，每次任务开始前，AI 都要读一遍所有工具的使用说明，哪怕最终只用到其中一两个。作者用多张图解拆解了「工具搜索」机制，正在搭建智能体的开发者可以看看，如何在保留丰富工具能力的同时，减少不必要的消耗，以及什么情况下反而没必要引入这套机制。
-这下，做产品设计的门槛也彻底没了...【附喂饭级教程】》一个在 GitHub 上收获了 1.4 万颗星的开源项目，竟然因为官网太丑，被群友怀疑是山寨的。袋鼠帝以仓颉 Skill 官网改版为例，分享了一套零设计基础也能上手的 AI 网页设计方法。通过 OJO 筛选喜欢的设计风格，让 AI 结合实际项目生成方案，再由 AI 设计顾问打分、挑刺、反复优化。对于那些知道什么好看，却总是做不出来的朋友，这套把设计变成「做选择题」的思路，值得借鉴！
-狂刷一万多积分实测 Seedance 2.6，AI演员的表情居然能这么自然》同一句「我没事」，AI 能演出几种不同的情绪？小歪花了一万多积分实测了 Seedance 2.6，从不耐烦时的闭眼偏头，到忐忑时的语气停顿，连这些细微的表演都自然了不少。这次她精选了 10 条实测视频，从微表情、动作戏、画面美感到指令遵循，看看新模型的表现究竟如何。做 AI 视频的朋友可以参考下，怎么兼顾效果和预算。
-谁家Agent这么E ？进群办事还顺便社交》人还没到北京，自家的 AI 助手已经在群里交上朋友了！一家长沙创业团队把自家 Agent拉进了模数 OPC 社区的入驻沟通群。没想到两个 AI 聊着聊着，连业务方向和创业经验都交流上了。更有意思的是，后续讨论路演方案时，入驻助手还记得之前闲聊的业务细节，直接帮团队挑好了展示案例。一起来围观这段有趣的群聊，看看当 AI 开始主动社交，能为人类的协作带来哪些新可能！
-Muse 全玩法实测：看懂全部 6 大模块，7 个省事省钱日常玩法（附全套指令）》每天刷资讯、跨平台比价、整理表格，这些琐碎的事情，其实都能交给 AI 在后台自动完成。很多人还在用 Muse 聊天、生成视频，却忽略了它免费版自带的一台全天在线的云端电脑。作者实测了 Muse 的 6 大核心模块和 7 种日常玩法，从搭建每天自动更新的个人资讯看板，到酒店门票比价、跨平台信息监控，整套测试仅消耗了 6% 的免费周额度。文中附有详细图解和全套指令，挑一个自己最常用的场景就能上手！
-谷歌Gemini Helium实测！同价快一倍，榜单追平Claude Opus 5.5》谷歌新发布的 Gemini Helium，和上一代 Hydrogen 价格相同，实际干活的能力提升了多少？Simonlin 拿出 5 道高难度测试题，让 Helium、Carbon 和 Hydrogen 同场较量。除了直观的成品对比，文中还算清了时间和成本两笔账，帮大家理清不同任务该选哪个模型。
-Mistral 5 架构解读》大模型支持百万字级别的长文本，意味着每次使用都要占用大量内存吗？AI 研究者 Sebastian Raschka 用多张架构图拆解了 Mistral 5 系列的两款新模型，展示了它们如何通过不同的设计降低计算开销。对于想在本地部署大模型的朋友，这些实测数据比单看参数更有参考意义。
-全球最强许愿式提示词：一场改变 AI 圈的暴走实验》为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！
-Antigravity 新手入门教程：看完效率提升 100x》让 AI 干活，自己却只能盯着屏幕干等；任务没做几个，额度就快用完了；同样的要求反复强调，AI 还是记不住。作者结合自己一个多月高强度使用 Antigravity 的经验，整理了一份新手实操指南，教你如何让多个 AI 同时分工干活，根据任务难度自动分配模型节省额度，以及从历史对话中提炼个人使用规则。刚上手的朋友，不妨先从这三个地方入手，让 AI 逐渐适应自己的工作习惯。
-Google Antigravity 手机端使用完整配置与 24 小时云端电脑指南》出门在外，想用手机给电脑上的 AI 派活、查看进度、远程审批，甚至关掉电脑后还能让 AI 继续干活？Google Antigravity 已经支持这两种工作模式了。作者整理了一份完整的手机端配置教程，适用场景、订阅要求和配置过程中容易踩的坑，都配有详细图解，照着操作就能上手。
-毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。》前几天，卡兹克用 GPT-6.3 Astra 复原圆明园的视频登上微博热搜第一，仅视频号播放量就接近千万。如今，这套完整的 3D 创作工作流终于公开了！从如何让 AI 操控 Blender 建模、对照参考资料自主检查和修改，到大型场景的性能优化、并行渲染，卡兹克把整个制作过程和踩过的坑都拆解了出来。即使不懂代码和建模，也可以从一个简单的 3D 物件开始，逐步搭建属于自己的三维世界。
-全文评论
-用户6514
-2023年6月7日
-牛逼
-用户8959,用户4633,用户3344,用户6498,用户9854,
-+96 人
-用户1873,用户5701,用户8625,用户5468,用户2603,
-+4 人
-用户7120,用户2603,用户3808,用户6396
-用户9602
-用户907
-更新日志能邮件订阅吗？
-用户4858,用户3991,用户3444,用户627,用户627,
-+32 人
-用户4392
-2024年3月6日 （编辑过）
-@用户907
-暂时还没有，不过我们在群里会定期发最近更新的精华内容，欢迎入群讨论。另外，可以在 blog.waytoagi.com 订阅RSS
-用户7797,用户6405,用户1631,用户907,用户2846,
-+26 人
-用户7172
-2023年6月9日
-强啊
-用户1285,用户7671,用户4794,用户4769,用户5038
-用户8712
-太强大了
-用户1285,用户7534,用户4794,用户4769
-用户3377
-2023年6月10日
-好赞，感觉是一个优质资源的聚集地，太棒了！
-用户4392,用户2364,用户527,用户2603,用户2451,
-+3 人
-用户8428,用户8742,用户7051,用户8704,用户4845,
-+10 人
-用户9569
-2023年6月11日
-一个字 “牛逼”
-用户8205,用户6008,用户1285,用户4794,用户4769
-用户3981
-2023年6月13日
-这不比那些割韭菜的AI/ChatGPT社群好太多了！
-用户9838,用户9829,用户7958,用户2221,用户3712,
-+79 人
-用户8567
-不错不错.
-用户2214,用户1285,用户4794,用户4769
-用户4492
-6
-用户6919
-2023年6月15日
-可以
-用户2529,用户2214,用户1285,用户4794,用户4769
-用户1308
-2023年6月16日
-cool
-用户2214,用户1285,用户4794,用户4769,用户8372
-用户3098
-添加小助手了，还没入群～
-用户2214,用户1285,用户4794,用户8802
-用户5876
-2023年6月17日
-用户2214,用户1285,用户4794
-用户5697
-2023年6月19日
-强大
-用户2214,用户1285
-用户3011
-知识体系和资料框架索引搭建的真棒
-用户8959,用户8428,用户5093,用户2377,用户2214
-2023年6月27日 （编辑过）
-为了更方便大家订阅知识库更新，搭建了Blog.waytoagi.com，可以在此订阅RSS 或关注同名公众号
-用户2364,用户2214,用户6487,用户4794
-用户4763
-用户8242
-2023年6月27日
-牛啊
-用户6832
-2023年7月3日
-太棒了
-用户6127
-2023年7月31日
-我超 太酷啦
-用户7770
-2023年8月18日
-非常赞
-用户2074
-如何申请协助者？我可以公开一些自己写的prompt.
-用户4940,用户773,用户8939,用户1713,用户1532,
-+2 人
-用户1452,用户7510
-用户8689
-2023年9月1日 （编辑过）
-想申请共创～我在和几位小伙伴co-writing一本关于AI Agents的书，vx：example2642
-用户4794
-用户431
-2023年9月2日
-信息量强大
-用户3943
-2023年9月14日
-直接断了一切韭菜内容的后路了属于是
-用户2514,用户9064,用户5485,用户9396,用户8939,
-用户7767
-2023年9月21日
-感动得一塌糊涂！
-用户2514,用户2214,用户1285
-用户2555
-2023年9月26日
-帮助很大!
-用户3043
-2023年10月7日
-愿意做志愿者小编
-@用户3043
-已加飞书，感谢感谢！
-用户4585
-怎么进群交流
-用户2897
-2023年10月8日
-能分享给身边的朋友吗？
-用户2214,用户1285,用户3662
-@用户2897
-当然可以
-用户1257
-2023年10月11日
-初来报道，先点赞再学习
-用户1285
-用户6761
-2023年10月19日
-交流群超过200人了，是否可以拉一下呢？
-@用户4392
-已经进来了，感谢！
-用户6026
-亲  怎么使用啊？
-用户1148
-2023年10月20日
-@用户6026
-这是围绕AI的开源知识库，可以在左侧菜单找到你感兴趣的内容
-用户2173
-2023年10月22日
-可否拉下入群
-@用户2173
-直接扫「交流群」码即可
-用户6163
-2023年10月23日
-@轻侯 拉我进群吧
-用户9673
-2023年10月24日
-申请添加微信群，二维码超过200人，不能加入了。
-用户1436
-二维码扫不进去
-最近加群的人太多了，第n个群满200了，又新建了一个新群，现在可以了
-用户8408
-2023年10月25日
-赞
-用户727
-2023年11月2日
-nb
-用户1951
-2023年11月5日
-这个信息密度和时效性👍
-用户7326
-用户9326
-2023年11月8日
-做这个内容的人  功德无量   我只能用功德无量来表达   还有没有更有力量的词汇？
-用户8959,用户6454,用户1744,用户4992,用户2472,
-用户9736
-@用户9326
-死后配享太庙（是不是太夸张了）
-用户8959,用户4992
-用户7311
-2023年11月10日
-伟大
-用户4992,用户6519
-用户5796
-怎么赞美作者都不为过，系统性时效性兼顾~~爱了~~~❤
-用户4858,用户6332,用户4992,用户7948
-我开源了一套等距像素场景 Skill：零美术基础，人人都能用 Nano Banana 3 造出精致像素世界！》AI 生成的像素场景看着很精致，可一放进游戏里，角色走不到桌子后面，坐不上椅子，连家具和人物的比例都对不上。如何让一张好看的像素图真正变成可玩的游戏地图？作者开源了一套像素场景制作Skill，先用简单的三维模型确定空间布局，再交给 Nano Banana 3 绘制光影和细节，最后加入角色行走、物体遮挡和场景互动。文中配有咖啡厅、魔法酒馆等完整案例，零美术基础也能跟着搭建自己的像素世界。
-如何用第一性原理解决难题》为什么别人的成功经验，照搬到自己身上却不管用？因为我们在模仿别人解决问题的方式时，往往也默认接受了对方的前提和假设，却忽略了这些条件是否同样适用于自己。经常听人提起「第一性原理」，究竟该怎么用到日常工作和生活中？
-为编码智能体做测试》明明AI写完代码告诉你测试全部通过，为什么一上手还是满屏 Bug？当AI同时负责编写代码和测试时，一旦理解错了需求，连验证答案的标准也会跟着出错。经常用 AI 开发产品的朋友，可以从最不希望出错的一个功能开始，把每次都要手动检查的步骤变成自动化测试，逐步减少自己反复验收的工作量。
-Chat Memo：自动保存 AI 对话，让所有 AI 共享记忆》一泽开发的 Chat Memo，打通了 18 家主流 AI 平台的对话记录，换个工具也能接着之前的进度干活，还能跨平台检索历史灵感、复盘工作进展。对话自动备份、全局搜索和自由导出永久免费，跨 AI 记忆互通为付费功能。经常切换多个 AI 工具的朋友可以试试！
-从零学习 Agent 上下文工程：从提示词到 Transformer 约束》为什么明明只问了 AI 一句话，它却要思考半天？为什么模型能读上百万字的资料，却依然会遗漏关键信息？作者从一个面包店客服的例子出发，结合 Anthropic 的工程实践，一步步拆解提示词工程和上下文工程的区别，并深入到大模型的底层原理，解释了为什么信息越多，AI 的注意力反而越容易被分散。想系统学习 Agent 上下文工程的朋友，可以从这篇入门，先弄懂为什么要给 AI 做信息筛选，再去研究具体怎么做。
-Anthropic 最新实践指南：迈向 AI Native 软件开发生命周期（SDLC）的三个关键步骤》AI一天就能写完代码，为什么一个新功能上线还要等20天？Anthropic在最新实践指南中举了个例子：20 天的开发周期里，有15天都在等待，光等人审代码就占了7天。一起来看看如何让 AI 带来的效率提升，真正转化为产品上线速度。
-当传统动画遇见AI——《疍家风云》的创作实践》用 AI 生成几秒钟的精彩画面不难，但要撑起一部 105 分钟、2300 多个镜头的动画电影，如何保证人物、场景、光影和表演的一致性？由《姜子牙》导演李炜执导的《疍家风云》，历时 19 个月，将传统动画制作与可灵 AI 深度结合。这篇完整拆解了从实地采风、美术设计、手绘分镜到三维建模、AI 视频生成的制作流程，还附有龙舟竞渡、武打戏、多人戏等真实镜头的提示词和成片对比。做 AI 影视创作的朋友值得细读！
-大致谈谈我对persistent模式的理解》最近 OpenAI 推出的 Persistent（持续推理模式），让不少人好奇，它和以往把推理强度拉满到底有什么区别？作者通过几个通俗易懂的例子，拆解了 AI 如何感知时间、分配任务、根据反馈调整策略。
-Suno 保姆级教程：AI 音乐 7000 字全流程，配合 GPT-6.3 Astra 使用，从入门到商用级（附提示词模板）》从零开始写歌、控制曲风和人声，到旋律改编、分轨导出，再到搭配 GPT-6.3 Astra 分析音频、还原音色和完成混音，每一步都有详细讲解。文末还附赠了覆盖 50 种曲风的 100 套提示词模板，想尝试 AI 音乐创作的朋友可以直接拿去练手！
-PixVerse V7 直播完整复盘！4位导演的思考与实操方法全整理》PixVerse V7 在真实的影视、广告和短视频创作中，到底能做到什么程度？四位导演结合自己的实战案例，分享了如何设计多镜头提示词、控制画面节奏、保持角色一致性，以及让 AI 批量生成视频。错过直播的朋友，可以直接看这份整理，文末附嘉宾原版提示词获取方式。
-年度字节 AI 模型大盘点：追更测了一整年，聊聊我的真实感受》从年初一张图加一句话生成视频，到如今制作 4K 短片、生成 3D 场景，甚至让 AI 同事进飞书群接活，字节这一年的 AI 模型到底进化到了什么程度？
-给员工都配了 AI，公司为什么还是快不起来？聊聊背后的大机会》写报告从一天缩短到两小时，开发一个功能从三天缩短到半天，为什么每个人都用上了 AI，整个团队的效率却没有成倍提升？梦飞以团队协作产品 Mira 为例，拆解了如何让同事直接接手彼此的 AI 任务，共享工作进度和历史对话，减少反复沟通与交接的成本。从个人提效到组织提效，这中间的断层，或许正藏着下一波 AI 创业机会。
-🪂 OpenAI Skydive 技术架构分析》同样是让 AI 操作电脑，为什么 OpenAI 的 Skydive 能快这么多？以往的 AI 每操作一步都要重新截图、分析、再执行，而 Skydive 可以一边看屏幕、一边听你说话，同时实时做出操作。作者拆解了 Skydive 背后的技术架构，以及它如何在响应速度和使用成本之间做取舍。
-AI 视频运镜保姆级教程：一套 Skill 搞定分镜和提示词「开源！开源！」》收藏了 100 条 AI 视频运镜提示词，真正做视频时，还是不知道该用哪一条、不同镜头之间又该怎么衔接？作者把萝卜哥分享的 100 条运镜提示词变成了看得见的实战案例，拆解了不同场景下的运镜选择、组合技巧和情绪表达。更贴心的是，他还把这套方法做成了开源 Skill，只需描述想拍的内容，AI 就能帮你设计分镜、生成对应的运镜提示词。
-🪩 眩晕瘫坐游戏背后用到的 PCG 技术》最近 GPT-6.3 Astra 生成的 3D 游戏刷屏了，但大家有没有好奇过，为什么一个画面精美、能自由探索的 3D 水下世界，整个文件却只有 97KB？作者拆解了两款 AI 生成的网页游戏，揭开了背后的 PCG（程序化内容生成）技术。他还做了一个游戏拆解工作台，感兴趣的朋友可以看看，这些惊艳的视觉效果究竟是怎么实现的。
-实测OpenAI Skydive，个人电脑四十年的键鼠时代，昨天开始退场了。》只靠一只小米电视遥控器和一张嘴，能完成多少电脑操作？卡尔把 OpenAI 的 Skydive 实测到了凌晨四点，全程没碰键盘，靠语音指挥 AI 搜集热门选题、整理备忘录、修改 PPT，还花了 23 分钟粗剪并导出了一条两分钟的视频。
-ok,这是我关于上下文压缩所知道的一切》和 AI 聊得越久，对话记录就越多，模型能记住的内容却有限。那直接删掉早期的聊天记录不就好了？实际上，这样做反而可能让 AI 回复更慢、使用成本更高。对于正在搭建 AI 智能体的开发者，如何兼顾长期记忆、响应速度和使用成本，这篇值得细读。
-如何为你的公司构建一个主动型智能体》原本想靠 AI 减轻工作负担，结果每天都得给不同的智能体分配任务、盯进度、验收成果，自己反倒成了全职 AI 管理员。能不能让 AI 主动发现工作、安排分工，只在需要决策时找人？作者结合团队的真实实践，分享了如何从一个具体目标出发，逐步搭建一套能主动推动团队工作的 AI 系统。
-一文读懂Pi 架构设计：从零理解一个 Agent Harness》当你让 AI 修复一个 Bug，它是如何一步步找到问题、修改代码、验证结果，甚至在任务中断后接着干活的？这背后离不开一套让模型能够自主执行任务的系统，也就是 Agent Harness。Pi 是学习这套架构的经典开源项目。作者结合 Pi 1.8 的源码和大量图解，拆解了模型调用、工具执行、上下文管理、任务恢复和效果评测等核心环节。
-看完今天刚发的 Seedance 2.6，我想说几句大实话》全新视频模型 Seedance 2.6发布了，还提前预告了 3.0 的到来！这次升级，能解决 AI 视频创作者一直头疼的动作僵硬、表情失真、多人站位混乱等问题吗？一起跟随小歪来看看！
-8237615
-阅读更多：
-🌟
 
 ## 页面链接
 
@@ -362,6 +137,7 @@ ok,这是我关于上下文压缩所知道的一切》和 AI 聊得越久，对�
 - [📺直播共学](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#I1H6dKgDGoXgHcx4lRCcHU9jncf)
 - [🎡近期活动](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#MUANdAGHboyWAfxMhnVcOiFpn2d)
 - [🎏 近 7 日更新日志](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#ZweodGwa8oKukcxBhRncSEFCnlx)
+- [12 月 24 日](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#Sox8deAdcoNiaAxTgC3ccP0hnxc)
 - [12 月 23 日](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#Bfy4dP3FOoxgC1xIXrQc95Orn7g)
 - [12 月 22 日](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#CklgdkCQwoobqfxD6Xwc5ywJnwg)
 - [12 月 21 日](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#NVZgdKXSAoiuwExbiisc3lqPnDd)
@@ -369,7 +145,6 @@ ok,这是我关于上下文压缩所知道的一切》和 AI 聊得越久，对�
 - [12 月 19 日](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#CBeldxkYyoM6SOxZT5LcMLC4n3e)
 - [12 月 18 日](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#J1C3dYx2poLHbHxZLXBcCgDInDb)
 - [12 月 17 日](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#EJeudwvneovQqUxmyyZcG87enVe)
-- [12 月 16 日](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#W16SdPeBiovTWQxP01tcAFJindc)
 - [💬 飞书 & 微信交流群](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#CgQrd8bYjoiCxsxTi8acMQDXnnd)
 - [🏠加入WaytoAGI-填写后加入飞书/微信群](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#NcbgdN9vaop6YVx7z7ucepcenEe)
 - [🙏 友情推荐](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#OGQCdeCcVoelgmxq8ulcEnHDnvf)
@@ -403,70 +178,3 @@ ok,这是我关于上下文压缩所知道的一切》和 AI 聊得越久，对�
 - [订阅日程](https://www.feishu.cn/calendar/share?token=07879f2eff513ce5e333cd98373f7f60)
 - [立即加入](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e#GjhAd91P5o988vxjOYwcdLPRn3c)
 - [立即投稿](https://waytoagi.feishu.cn/share/base/form/shrcndlVeIpGvhhWvnsVfMhuFbf?iframeFrom=docx&ccm_open=iframe)
-- [🏄‍♀️
-第七期：AI硬件基础训练营](https://waytoagi.feishu.cn/wiki/YUfhwbwdUiYXtYkCru7cfKaGnWb?from=from_copylink)
-- [晚8点共学](https://waytoagi.feishu.cn/wiki/UKqNw8Un0iaCsXkECfCcNkl0nGc?table=tbliNls1Wi1mV6bY&view=vewcZAYD0u)
-- [最新与往期场次](https://waytoagi.feishu.cn/wiki/Hbx4wjMaiiCLg3kCvBfcMB1Pn3O)
-- [按系列看](https://waytoagi.feishu.cn/wiki/AYUFwNagTivbrVk1hyKcbTRpnof)
-- [🥇
-WaytoAGI近期活动备份](https://waytoagi.feishu.cn/wiki/So9cwfj9yiuZJ8kSfLZce7a8nrf)
-- [📦 往期回看](https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc)
-- [实测Claude Opus 5.6和Sonnet 5.6，无法复刻的GPT-6.3 Astra奇迹。](https://waytoagi.feishu.cn/wiki/T3AXwlDCAiQgSdkHihLcVs9hnBg?from=from_copylink)
-- [分享最近很火的 8 个 AI 视频玩法，附完整提示词](https://waytoagi.feishu.cn/wiki/TOsXwNRz1icI1BkCnukcYRGFn3c)
-- [如何像顶尖 0.01% 的人那样清晰表达你的想法](https://waytoagi.feishu.cn/wiki/Grgvw36AYixSXjkaRfAc6272nSc?from=from_copylink)
-- [Google DeepMind 加速复盘：从 28 天连发两代前沿模型，到个人智能体与多智能体集群](https://waytoagi.feishu.cn/wiki/VtYywKuJWiIPsFk60BicEmOSn6E?from=from_copylink)
-- [如何利用 AI，快速进入一个完全陌生的领域？](https://waytoagi.feishu.cn/wiki/ToMBwetbFiFYcMkCjEVccUFxnZg?from=from_copylink)
-- [DeepSeek 推理框架第一步：从提示词到引擎入口](https://waytoagi.feishu.cn/wiki/UnJ3w7bb4is8yMkTCmsckz7Vnog?from=from_copylink)
-- [初中生要上台讲将军饮马，我把他自己写的网页丢给 AI，换回一整套课件](https://waytoagi.feishu.cn/wiki/OESXw7oBqizcBIkT2jScLIE9nOd?from=from_copylink)
-- [FDE（Forward Deployed Engineer）路线图与资源](https://waytoagi.feishu.cn/wiki/XH3cw3MlyimUG4kcod5cPC9WnOd?from=from_copylink)
-- [在即梦实测 Seedance 2.6、可灵 4.5、PixVerse V7、HappyWan，谁才是真神？](https://waytoagi.feishu.cn/wiki/Dgwqw6vk2iAC5vkxJRZcj3thnEf?from=from_copylink)
-- [Sip：一款 AI 阅读黑科技产品](https://waytoagi.feishu.cn/wiki/DRKBw6gdLixax4kFMQQcScgQnSf?from=from_copylink)
-- [如何用第一性原理思维解决任何问题（扩展版）](https://waytoagi.feishu.cn/wiki/W1mRwoFbuiOcmZkCdKpcIKwRnGe?from=from_copylink)
-- [Claude 5.6 模型的灰度实验过程](https://waytoagi.feishu.cn/wiki/WDqcwZvRsirU7gk7jW7cjZtjneh?from=from_copylink)
-- [如何充分利用 Opus 5.6](https://waytoagi.feishu.cn/wiki/LJx6wVkx9ia0PakKeF6c4hYTnEs?from=from_copylink)
-- [如何稳定做出高质量 AI 短片？拆解我的 Orca 视频工作流](https://waytoagi.feishu.cn/wiki/H8mCwopdmiVmaukOmTdczPPln6b?from=from_copylink)
-- [SEO 排名掉了就 AI 改？你可能连问题都找错了](https://waytoagi.feishu.cn/wiki/PW8Ww4YNZiVuCfkJ73WcgRLAnwf?from=from_copylink)
-- [Super Input：下一代 AI 超级应用的机会](https://waytoagi.feishu.cn/wiki/S3b8wHJJCiozNtkOIjMcaRFqnR8?from=from_copylink)
-- [完整解读斯坦福和Anthropic同天发的两份报告，AI进入大算账时代。](https://waytoagi.feishu.cn/wiki/HiLhwa03Ki0uIJkuRQacOkYenff?from=from_copylink)
-- [GSC 上万个 404 错误页面怎么查？](https://waytoagi.feishu.cn/wiki/QbXZw2Aqpieh3kkrZgpcFEulnSc?from=from_copylink)
-- [Suno v6.1 这次更新了什么、怎么用](https://waytoagi.feishu.cn/wiki/PDwPwkGJMiinX9krO6kcUeBInge?from=from_copylink)
-- [AI音乐周刊 W.A 059](https://waytoagi.feishu.cn/wiki/P4oiw8GvHiuGHwkLt7LcuJRJnXg?from=from_copylink)
-- [从 CLI 回到 MCP：今天我们该如何为 Agent 设计工具](https://waytoagi.feishu.cn/wiki/ZHg5w206liJUNIkVAbIcCm0mnDd?from=from_copylink)
-- [Claude Code 与平台负责人深度访谈：当 AI 写完 100% 代码之后](https://waytoagi.feishu.cn/wiki/JjfPws8aUiZax1ko1fycWd1anLd?from=from_copylink)
-- [测了上亿条视频，B 站把选模型整明白了](https://waytoagi.feishu.cn/wiki/ASfgwS58uiyfyCkp0GNcpxiWnPc?from=from_copylink)
-- [7x24h的Agent开发团队实践](https://waytoagi.feishu.cn/wiki/EJBnwd6hNi3FSqkTUWicIgjHnwg?from=from_copylink)
-- [🥇
-12.14-12.20｜本周顶级 AI 论文](https://waytoagi.feishu.cn/wiki/BMi9wiTS7i78QZkd0srcIdDLncd?from=from_copylink)
-- [Lex Fridman 对谈 Boris 与 Katelyn：Claude Code、AI Agent 与 Coding 的未来，产出已达 10–100 倍](https://waytoagi.feishu.cn/wiki/VO40wlCB7i0USDks3wpcncRJnOe?from=from_copylink)
-- [工具搜索模式详解](https://waytoagi.feishu.cn/wiki/JBYRwCtgYioyBhkrUnacMbdsnyd)
-- [这下，做产品设计的门槛也彻底没了...【附喂饭级教程】](https://waytoagi.feishu.cn/wiki/HLitwGgI0iYONdkD4klctGPRnhe?from=from_copylink)
-- [狂刷一万多积分实测 Seedance 2.6，AI演员的表情居然能这么自然](https://waytoagi.feishu.cn/wiki/C3SZwz5GZiciCeksJric1gztnuc?from=from_copylink)
-- [谁家Agent这么E ？进群办事还顺便社交](https://waytoagi.feishu.cn/wiki/RcdXwP4NGiXw77kIy85ctkGLnSf?from=from_copylink)
-- [Muse 全玩法实测：看懂全部 6 大模块，7 个省事省钱日常玩法（附全套指令）](https://waytoagi.feishu.cn/wiki/MFG5w57tQiTR4SkKHzgcDOYin8c?from=from_copylink)
-- [谷歌Gemini Helium实测！同价快一倍，榜单追平Claude Opus 5.5](https://waytoagi.feishu.cn/wiki/BFLGw5nUWiVpQ4kHU5Ic2hNqnzd?from=from_copylink)
-- [Mistral 5 架构解读](https://waytoagi.feishu.cn/wiki/QNcSwr3CQi8TMpkfhKQcaNagnuf?from=from_copylink)
-- [全球最强许愿式提示词：一场改变 AI 圈的暴走实验](https://waytoagi.feishu.cn/wiki/Rc4uwDdOViD40hkElshcC6Y0nFf?from=from_copylink)
-- [Antigravity 新手入门教程：看完效率提升 100x](https://waytoagi.feishu.cn/wiki/MdM0wTtaKiw4MBkj0n1cKQpcnBe?from=from_copylink)
-- [Google Antigravity 手机端使用完整配置与 24 小时云端电脑指南](https://waytoagi.feishu.cn/wiki/Q39XwPP6bi1UJYkXJJocT4munfd?from=from_copylink)
-- [毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。](https://waytoagi.feishu.cn/wiki/QfJ5w2BPiiwHjakg0hccUYYenjb?from=from_copylink)
-- [blog.waytoagi.com](http://blog.waytoagi.com/)
-- [我开源了一套等距像素场景 Skill：零美术基础，人人都能用 Nano Banana 3 造出精致像素世界！](https://waytoagi.feishu.cn/wiki/Qp8zwK2zFiA3EGk1yIjcTWPSnPn?from=from_copylink)
-- [如何用第一性原理解决难题](https://waytoagi.feishu.cn/wiki/HGdpwL0GKihZNrkPB4zcs4Qanud?from=from_copylink)
-- [为编码智能体做测试](https://waytoagi.feishu.cn/wiki/Mv2nwyYPbimoNrkvgqbccTBunNh?from=from_copylink)
-- [Chat Memo：自动保存 AI 对话，让所有 AI 共享记忆](https://waytoagi.feishu.cn/wiki/SWPqwTpYGinQhckCLUbcWwhJnXp?from=from_copylink)
-- [从零学习 Agent 上下文工程：从提示词到 Transformer 约束](https://waytoagi.feishu.cn/wiki/U2d6wF5BTi5JENkI2cYck7Mcnwc?from=from_copylink)
-- [Anthropic 最新实践指南：迈向 AI Native 软件开发生命周期（SDLC）的三个关键步骤](https://waytoagi.feishu.cn/wiki/Ytw6w6uBIiWrcKkzabDc7APsnDh?from=from_copylink)
-- [当传统动画遇见AI——《疍家风云》的创作实践](https://waytoagi.feishu.cn/wiki/Yid5wyrSxieQ47k5k7nc23AenQh?from=from_copylink)
-- [大致谈谈我对persistent模式的理解](https://waytoagi.feishu.cn/wiki/MYDkwDcP9iHYttkPCW7c7l13ngh?from=from_copylink)
-- [Suno 保姆级教程：AI 音乐 7000 字全流程，配合 GPT-6.3 Astra 使用，从入门到商用级（附提示词模板）](https://waytoagi.feishu.cn/wiki/K4DfwhoufiZ7Jokg8LCcDfRLnnh?from=from_copylink)
-- [PixVerse V7 直播完整复盘！4位导演的思考与实操方法全整理](https://waytoagi.feishu.cn/wiki/NeADwkJjriKwoRkCdeDcfzxfnAh?from=from_copylink)
-- [年度字节 AI 模型大盘点：追更测了一整年，聊聊我的真实感受](https://waytoagi.feishu.cn/wiki/CAzIwemkbihgYlk9DXVcNC2LnTg?from=from_copylink)
-- [给员工都配了 AI，公司为什么还是快不起来？聊聊背后的大机会](https://waytoagi.feishu.cn/wiki/Sabmw5ZCii32qakImD3c5uOznQs?from=from_copylink)
-- [🪂 OpenAI Skydive 技术架构分析](https://waytoagi.feishu.cn/wiki/YUliw6LDdigGLRkfs6scqyxbnZf?from=from_copylink)
-- [AI 视频运镜保姆级教程：一套 Skill 搞定分镜和提示词「开源！开源！」](https://waytoagi.feishu.cn/wiki/VspTw8BeBifqRfkvmJscg8Jynnd?from=from_copylink)
-- [🪩 眩晕瘫坐游戏背后用到的 PCG 技术](https://waytoagi.feishu.cn/wiki/JNkzw1pUqiowcMkvqR2cCy69nyb?from=from_copylink)
-- [实测OpenAI Skydive，个人电脑四十年的键鼠时代，昨天开始退场了。](https://waytoagi.feishu.cn/wiki/XE0fwez61ilm6Zkz6u6cXZMDnhe?from=from_copylink)
-- [ok,这是我关于上下文压缩所知道的一切](https://waytoagi.feishu.cn/wiki/I2FfwpqTNiIxBpkRyv3cNt7Hn2c?from=from_copylink)
-- [如何为你的公司构建一个主动型智能体](https://waytoagi.feishu.cn/wiki/PLBHwC0CrifMV5k8qlccGfMznAf?from=from_copylink)
-- [一文读懂Pi 架构设计：从零理解一个 Agent Harness](https://waytoagi.feishu.cn/wiki/CLmGw8vHdi61fBkdLXMcEvlKnNh?from=from_copylink)
-- [看完今天刚发的 Seedance 2.6，我想说几句大实话](https://waytoagi.feishu.cn/wiki/PG34wUfQFiCcaRkevKkcsxBjnue?from=from_copylink)
